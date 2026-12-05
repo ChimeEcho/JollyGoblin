@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JollyGoblin Exchange</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">JG</span><strong>JOLLYGOBLIN</strong><span>EXCHANGE</span></div>
+    <div class="market-status"><span class="status-dot"></span> MARKET OPEN <b id="clock">--:--:--</b></div>
+  </header>
+
+  <main class="shell">
+    <aside class="left-panel">
+      <section class="panel">
+        <div class="panel-title">MARKET BOARD <button id="refreshBtn">↻</button></div>
+        <div id="tickerList" class="ticker-list"></div>
+      </section>
+    </aside>
+
+    <section class="workspace">
+      <div class="quote-header">
+        <div><span id="assetSector" class="eyebrow">SECTOR</span><h1 id="assetName">Select an asset</h1></div>
+        <div class="quote"><span id="assetPrice">$0.00</span><b id="assetChange">0.00%</b></div>
+      </div>
+
+      <div class="chart-toolbar">
+        <div class="range-tabs"><button class="active">1H</button><button>1D</button><button>1W</button><button>1M</button></div>
+        <div class="indicators">
+          <label><input type="checkbox" id="smaToggle" checked> SMA 20</label>
+          <label><input type="checkbox" id="bollingerToggle"> Bollinger</label>
+          <label><input type="checkbox" id="volumeToggle" checked> Volume</label>
+        </div>
+      </div>
+
+      <div class="chart-wrap"><canvas id="marketChart"></canvas></div>
+
+      <div class="trade-panel panel">
+        <div class="trade-tabs"><button class="active">MARKET ORDER</button><button>LIMIT</button></div>
+        <div class="trade-grid">
+          <label>QUANTITY<input id="quantity" type="number" min="1" value="1"></label>
+          <div class="estimate"><span>EST. VALUE</span><strong id="estimate">$0.00</strong></div>
+          <button id="buyBtn" class="buy">BUY</button>
+          <button id="sellBtn" class="sell">SELL</button>
+        </div>
+      </div>
+    </section>
+
+    <aside class="right-panel">
+      <section class="panel score-panel">
+        <div class="panel-title">CHAMPIONS</div>
+        <div id="leaderboard"></div>
+      </section>
+      <section class="panel portfolio-panel">
+        <div class="panel-title">YOUR PORTFOLIO</div>
+        <div class="account-line"><span>Cash</span><strong id="cash">$0.00</strong></div>
+        <div class="account-line"><span>Net Worth</span><strong id="netWorth">$0.00</strong></div>
+        <div id="holdings" class="holdings"></div>
+      </section>
+    </aside>
+  </main>
+
+  <dialog id="nameDialog">
+    <form method="dialog">
+      <h2>Enter the Exchange</h2>
+      <input id="playerName" maxlength="18" placeholder="Trader name" value="Goblin">
+      <button id="joinBtn" value="join">Begin Trading</button>
+    </form>
+  </dialog>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

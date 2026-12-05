@@ -1,0 +1,12 @@
+{
+  "assets": [
+    {"symbol":"DRGN","name":"Dragon Hoard Guild","sector":"Arcana","base":124.40,"volatility":0.018,"color":"#a78bfa","seed":11},
+    {"symbol":"MOON","name":"Moonbeam Logistics","sector":"Transport","base":68.25,"volatility":0.012,"color":"#67e8f9","seed":23},
+    {"symbol":"GRNT","name":"Granitehold Arms","sector":"Industry","base":91.80,"volatility":0.016,"color":"#f59e0b","seed":37},
+    {"symbol":"ELXR","name":"Elixir Exchange","sector":"Alchemy","base":42.60,"volatility":0.022,"color":"#34d399","seed":43},
+    {"symbol":"WYRN","name":"Wyvern Air Freight","sector":"Transport","base":153.70,"volatility":0.020,"color":"#fb7185","seed":59},
+    {"symbol":"RUNE","name":"Runeweave Networks","sector":"Arcana","base":77.10,"volatility":0.014,"color":"#60a5fa","seed":71}
+  ],
+  "startingCash":10000,
+  "marketIntervalMs":3000
+}
